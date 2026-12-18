@@ -1,0 +1,56 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "linkyjayy.buttonsfx",
+	"name": "Button SFX",
+	"version": "v1.0.0",
+	"developer": "LinkyJayy",
+	"description": "Plays a sound effect whenever you click a button outside of levels.",
+	"tags": ["interface", "customization"],
+	"resources": {
+		"files": [
+			"resources/button.wav"
+		]
+	},
+	"settings": {
+		"enabled": {
+			"name": "Enabled",
+			"description": "Play a sound when a button is clicked.",
+			"type": "bool",
+			"default": true
+		},
+		"sound-file": {
+			"name": "Sound File",
+			"description": "The sound that plays when you click a button. Pick any <cy>.wav</c>, <cy>.mp3</c> or <cy>.ogg</c> file to replace the default sound.",
+			"type": "file",
+			"default": "{mod_resources_dir}/button.wav",
+			"control": {
+				"dialog": "open",
+				"filters": [
+					{
+						"description": "Audio files",
+						"files": ["*.wav", "*.mp3", "*.ogg"]
+					}
+				]
+			}
+		},
+		"volume": {
+			"name": "Volume",
+			"description": "Volume of the click sound, in percent. This is also scaled by the game's SFX volume.",
+			"type": "int",
+			"default": 100,
+			"min": 0,
+			"max": 200,
+			"control": {
+				"slider": true,
+				"arrows": true,
+				"arrow-step": 10,
+				"input": true
+			}
+		}
+	}
+}
